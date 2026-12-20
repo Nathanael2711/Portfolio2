@@ -305,6 +305,22 @@ h1, h2, h3, p { margin-top: 0; }
   .contact-main { grid-template-columns: 1fr; gap: 1rem; padding-top: 3rem; }
   .contact-main .page-intro { padding-bottom: 1rem; }
 }
+@media (min-width: 801px) {
+  .journey {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+  }
+  .journey > .wrap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .journey-grid {
+    flex: 1;
+    grid-auto-rows: minmax(245px, 1fr);
+  }
+}
 @media (max-width: 540px) {
   body { font-size: 15px; padding-bottom: 5.25rem; }
   .wrap { width: calc(100% - 2rem); }
