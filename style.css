@@ -85,8 +85,21 @@ h1, h2, h3, p { margin-top: 0; }
   box-shadow: 0 0 0 13px rgba(117, 243, 208, .025), 0 0 80px rgba(58, 174, 134, .12);
 }
 .portrait-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.portrait-art::before { content: ""; position: absolute; inset: 9%; border: 1px solid rgba(117, 243, 208, .15); border-radius: 50%; }
-.portrait-glow { position: absolute; width: 64%; height: 70%; top: 10%; left: 18%; border-radius: 50%; background: radial-gradient(ellipse, rgba(117, 243, 208, .18), transparent 68%); }
+.portrait-art::before {
+  content: "";
+  position: absolute;
+  inset: 9%;
+  border: 1px solid rgba(117, 243, 208, .15);
+  border-radius: 24px; /* au lieu de 50% */
+}
+.portrait-art {
+  border-radius: 24px; /* au lieu de 50% */
+  overflow: hidden;
+}
+.portrait-glow {
+  border-radius: 24px; /* même valeur que le conteneur */
+  filter: blur(30px);  /* pour garder un effet de lueur douce */
+}
 .avatar-head { position: absolute; width: 34%; height: 39%; top: 23%; left: 33%; border-radius: 48% 48% 45% 45%; background: linear-gradient(145deg, #d6b69b, #9b7663); box-shadow: inset -14px -10px 20px rgba(46, 36, 33, .28); z-index: 1; }
 .avatar-head::before { content: ""; position: absolute; width: 105%; height: 45%; left: -3%; top: -8%; border-radius: 70% 55% 25% 20%; background: #18251f; transform: rotate(-5deg); }
 .avatar-neck { position: absolute; width: 15%; height: 19%; top: 54%; left: 42.5%; background: #a27a62; }
