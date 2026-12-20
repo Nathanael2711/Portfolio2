@@ -324,6 +324,7 @@ h1, h2, h3, p { margin-top: 0; }
     flex: 1;
     grid-auto-rows: minmax(245px, 1fr);
   }
+  .card-title { flex: 1; }
 }
 @media (max-width: 540px) {
   body { font-size: 15px; padding-bottom: 5.25rem; }
