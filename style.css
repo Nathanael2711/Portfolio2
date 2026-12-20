@@ -114,7 +114,11 @@ h1, h2, h3, p { margin-top: 0; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 2.4rem; }
 .section-heading h2 { font: 700 clamp(2.4rem, 4vw, 3.4rem)/1.1 var(--display); letter-spacing: -.065em; margin: 0; }
 .section-heading > p { max-width: 350px; color: var(--muted); font-size: .9rem; margin: 0 0 .3rem; }
-.journey-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
 .journey-card { min-height: 245px; position: relative; padding: 1.35rem 1.4rem; background: var(--panel); border: 1px solid var(--line); border-radius: 7px; display: flex; flex-direction: column; transition: transform .2s, border-color .2s; }
 .journey-card:hover { transform: translateY(-4px); border-color: rgba(117, 243, 208, .45); }
 .card-number, .project-topline { color: #81958a; text-transform: uppercase; font: .62rem var(--mono); letter-spacing: .07em; }
