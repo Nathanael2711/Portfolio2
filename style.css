@@ -83,8 +83,10 @@ h1, h2, h3, p { margin-top: 0; }
   background: radial-gradient(circle at 50% 35%, #234d3d, #10271f 55%, #0c1f19 74%);
   border: 1px solid rgba(117, 243, 208, .4);
   box-shadow: 0 0 0 13px rgba(117, 243, 208, .025), 0 0 80px rgba(58, 174, 134, .12);
+}.portrait-image {
+  /* règles existantes… */
+  object-position: center 30%;
 }
-.portrait-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .portrait-art::before {
   content: "";
   position: absolute;
