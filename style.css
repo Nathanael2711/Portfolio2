@@ -85,7 +85,7 @@ h1, h2, h3, p { margin-top: 0; }
   box-shadow: 0 0 0 13px rgba(117, 243, 208, .025), 0 0 80px rgba(58, 174, 134, .12);
 }.portrait-image {
   /* règles existantes… */
-  object-position: center 30%;
+  object-position: center 40%;
 }
 .portrait-art::before {
   content: "";
