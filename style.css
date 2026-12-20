@@ -79,7 +79,7 @@ h1, h2, h3, p { margin-top: 0; }
 .scroll-cue span { color: var(--aqua); font-size: 1rem; }
 .hero-visual { position: relative; height: 520px; display: grid; place-items: center; }
 .portrait-art {
-  position: relative; width: min(345px, 72vw); aspect-ratio: 300 / 440; border-radius: 24px; overflow: hidden;
+  position: relative; width: min(345px, 72vw); aspect-ratio: 400 / 400; border-radius: 24px; overflow: hidden;
   background: radial-gradient(circle at 50% 35%, #234d3d, #10271f 55%, #0c1f19 74%);
   border: 1px solid rgba(117, 243, 208, .4);
   box-shadow: 0 0 0 13px rgba(117, 243, 208, .025), 0 0 80px rgba(58, 174, 134, .12);
