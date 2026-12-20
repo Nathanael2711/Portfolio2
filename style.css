@@ -96,10 +96,6 @@ h1, h2, h3, p { margin-top: 0; }
   border-radius: 24px; /* au lieu de 50% */
   overflow: hidden;
 }
-.portrait-glow {
-  border-radius: 24px; /* même valeur que le conteneur */
-  filter: blur(30px);  /* pour garder un effet de lueur douce */
-}
 .avatar-head { position: absolute; width: 34%; height: 39%; top: 23%; left: 33%; border-radius: 48% 48% 45% 45%; background: linear-gradient(145deg, #d6b69b, #9b7663); box-shadow: inset -14px -10px 20px rgba(46, 36, 33, .28); z-index: 1; }
 .avatar-head::before { content: ""; position: absolute; width: 105%; height: 45%; left: -3%; top: -8%; border-radius: 70% 55% 25% 20%; background: #18251f; transform: rotate(-5deg); }
 .avatar-neck { position: absolute; width: 15%; height: 19%; top: 54%; left: 42.5%; background: #a27a62; }
